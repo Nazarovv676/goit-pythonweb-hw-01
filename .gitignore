@@ -4,6 +4,10 @@ env/
 ENV/
 .venv/
 
+# Poetry
+# Note: poetry.lock should be committed for reproducible builds
+.poetry/
+
 # Python
 __pycache__/
 *.py[cod]

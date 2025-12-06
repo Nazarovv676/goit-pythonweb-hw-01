@@ -1,4 +1,28 @@
 # pyproject.toml
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "goit-pythonweb-hw-01"
+version = "0.1.0"
+description = "Python SOLID & Factory Pattern Implementation"
+authors = [
+    {name = "Ivan Nazarov", email = "nazarovv676@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.0"
+
 [tool.black]
 line-length = 88
 target-version = ['py311']
